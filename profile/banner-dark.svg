@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="224" viewBox="0 0 1280 320" role="img" font-family="'SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34d399" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="#121212"/>
+  <path d="M0 0H1280V1.5H0Z" fill="#34d399"/>
+  <circle cx="1120" cy="60" r="280" fill="url(#glow)"/>
+  <g transform="translate(48 56)">
+    <rect width="44" height="44" rx="11" fill="#34d399"/>
+    <path d="M13 22H31M14 17L9 22L14 27M30 17L35 22L30 27" fill="none" stroke="#121212" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text role="presentation" x="108" y="89" fill="#fafafa" font-size="30" font-weight="700" letter-spacing="-.4">XenoBox</text>
+  <text role="presentation" x="48" y="178" fill="#fafafa" font-size="46" font-weight="700" letter-spacing="-1">Mac runners for <tspan fill="#34d399">GitHub Actions</tspan>,</text>
+  <text role="presentation" x="48" y="234" fill="#fafafa" font-size="46" font-weight="700" letter-spacing="-1">built for AI coding agents.</text>
+  <g transform="translate(48 262)" font-size="16" fill="#a1a1aa">
+    <g transform="translate(0 0)">
+      <circle cx="3.5" cy="8.2" r="3.3" fill="#34d399"/>
+      <text role="presentation" x="20" y="12.5">Apple Silicon: M4 and M5 Pro</text>
+    </g>
+    <g transform="translate(330 0)">
+      <circle cx="3.5" cy="8.2" r="3.3" fill="#34d399"/>
+      <text role="presentation" x="20" y="12.5">$0.03/min, billed per second</text>
+    </g>
+    <g transform="translate(597 0)">
+      <circle cx="3.5" cy="8.2" r="3.3" fill="#34d399"/>
+      <text role="presentation" x="20" y="12.5">10GB sticky disk and 25GB cache per org</text>
+    </g>
+    <g transform="translate(927 0)">
+      <circle cx="3.5" cy="8.2" r="3.3" fill="#34d399"/>
+      <text role="presentation" x="20" y="12.5">$10 free credit</text>
+    </g>
+  </g>
+</svg>
