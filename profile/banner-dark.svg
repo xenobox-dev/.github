@@ -30,7 +30,7 @@
     </g>
     <g transform="translate(927 0)">
       <circle cx="3.5" cy="8.2" r="3.3" fill="#34d399"/>
-      <text role="presentation" x="20" y="12.5">$10 free credit</text>
+      <text role="presentation" x="20" y="12.5">runs-on: xenobox-macos-latest</text>
     </g>
   </g>
 </svg>
