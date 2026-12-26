@@ -20,10 +20,11 @@ jobs:
 |---|---|
 | **Price** | $0.03/min, billed by the second |
 | **Macs** | Apple silicon, assigned automatically |
-| **Builds** | Swift, SwiftUI, Flutter, React Native and Expo apps, with Xcode 27.2 or 26.6 |
+| **Builds** | Swift, SwiftUI, Flutter, React Native and Expo apps, with Xcode 27.2 or 26.6. Simulator tests need Xcode 27.2 |
+| **Not supported** | tvOS, watchOS and visionOS jobs, and iOS apps that include a watch app |
 | **Jobs at once** | No limit. A job waits only when no Mac is free |
 | **Spending limit** | None that stops jobs. Set `timeout-minutes` on each job |
-| **Sticky disk** | 10GB free per organization, then $0.50 per GB-month |
+| **Sticky disk** | 25GB free per organization, then $0.50 per GB-month |
 | **Actions cache** | 25GB free per organization |
 
 ## Start
