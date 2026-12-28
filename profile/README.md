@@ -21,7 +21,7 @@ jobs:
 | **Price** | $0.03/min, billed by the second |
 | **Free trial** | 200 macOS minutes for 30 days from your first job, once per GitHub organization. No card needed. One job at a time, 30 minutes at most per job, each job rounded up to whole minutes, sticky disk off |
 | **Macs** | Apple silicon, assigned automatically |
-| **Builds** | Swift, SwiftUI, Flutter, React Native and Expo apps, with Xcode 27.2 or 26.6. Simulator tests need Xcode 27.2 |
+| **Builds** | Swift, SwiftUI, Flutter, React Native and Expo apps, with Xcode 27.2 or 26.6. iOS Simulator tests run with Xcode 27.2 |
 | **Not supported** | tvOS, watchOS and visionOS jobs, and iOS apps that include a watch app |
 | **Jobs at once** | One during the free trial. No limit after a card is added: a job waits only when no Mac is free |
 | **Spending limit** | None that stops jobs. Set `timeout-minutes` on each job |
