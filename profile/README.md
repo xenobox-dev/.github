@@ -23,7 +23,7 @@ jobs:
 | **Paid use** | Prepaid credit, one-time purchases from $20. Credit you buy does not expire |
 | **Macs** | Apple silicon, assigned automatically |
 | **Builds** | Swift, SwiftUI, Flutter, React Native and Expo apps, with Xcode 27.2 or 26.6. iOS Simulator tests run with Xcode 27.2 |
-| **Not supported** | tvOS, watchOS and visionOS jobs, and iOS apps that include a watch app |
+| **Not supported** | tvOS, watchOS and visionOS simulators and tests, and builds for these platforms with Xcode 26.6. Building or archiving for them works with Xcode 27 |
 | **Jobs at once** | No fixed limit. Each additional job needs at least $0.03 of credit, and a job waits only when no Mac is free |
 | **When credit reaches $0** | Running jobs stop and new jobs do not start until an owner or admin adds credit |
 | **Sticky disk** | $0.50 per GB-month, prorated: charged each hour on that hour's peak size, from your credit |
